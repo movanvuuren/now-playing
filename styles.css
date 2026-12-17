@@ -1,0 +1,36 @@
+.np-view { display: flex; flex-direction: column; gap: 6px; padding: 14px; }
+.np-view.np-idle > :not(.np-empty) { display: none; }
+.np-empty { display: none; color: var(--text-faint); text-align: center; padding: 20px 0; }
+.np-view.np-idle .np-empty { display: block; }
+
+.np-source { align-self: flex-start; font-size: var(--font-ui-smaller); color: var(--text-muted); padding: 0 6px; width: auto; }
+.np-source:disabled { cursor: default; }
+.np-title { font-size: var(--font-ui-large); font-weight: var(--font-semibold); line-height: 1.3; }
+.np-artist { color: var(--text-muted); font-size: var(--font-ui-small); }
+
+.np-bar { height: 4px; border-radius: 2px; background: var(--background-modifier-border-hover); margin-top: 8px; overflow: hidden; }
+.np-fill { height: 100%; width: 0; background: var(--interactive-accent); transition: width 1s linear; }
+.np-times { display: flex; justify-content: space-between; font-size: var(--font-ui-smaller); color: var(--text-faint); font-variant-numeric: tabular-nums; }
+
+.np-controls { display: flex; justify-content: center; gap: 12px; margin-top: 4px; }
+.np-btn { width: 36px; height: 36px; }
+.np-btn:disabled { opacity: 0.3; cursor: default; }
+
+.np-status { cursor: pointer; }
+.np-hidden { display: none; }
+.np-art-toggle { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; }
+.np-view { position: relative; overflow: hidden; }
+.np-view > :not(.np-bg) { position: relative; z-index: 1; }
+.np-view > .np-art-toggle { position: absolute; }
+
+/* Artwork sits on a layer behind the content; a scrim keeps text readable */
+.np-bg { position: absolute !important; inset: -20px; z-index: 0 !important; background-size: cover; background-position: center; }
+.np-bg::after { content: ""; position: absolute; inset: 0; background: var(--background-primary); opacity: var(--np-dim, 0.7); }
+
+.np-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.np-text { min-width: 0; flex: 1; }
+.np-thumb { width: 64px; height: 64px; flex: none; object-fit: cover; border-radius: var(--radius-m); }
+
+.np-status { display: inline-flex; align-items: center; gap: 4px; }
+.np-status-icon { display: inline-flex; }
+.np-status-icon svg { width: 14px; height: 14px; }

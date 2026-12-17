@@ -1,0 +1,9 @@
+{
+  "id": "now-playing",
+  "name": "Now Playing",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Stripped-back Windows media controls: shows what Spotify, Audible, Libby, Amazon Music etc. are playing, with previous, play/pause and next.",
+  "author": "Mo van Vuuren",
+  "isDesktopOnly": true
+}
