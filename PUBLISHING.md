@@ -75,14 +75,14 @@ BRAT users can already install from your repo. The official list adds discoverab
 
 1. Read Obsidian's [plugin guidelines](https://docs.obsidian.md/Plugins/Releasing/Plugin+guidelines) and [submission requirements](https://docs.obsidian.md/Plugins/Releasing/Submission+requirements+for+plugins).
 2. Search [community-plugins.json](https://github.com/obsidianmd/obsidian-releases/blob/master/community-plugins.json) for "Now Playing" clashes. The display `name` can change later; the `id` (`now-playing`) cannot.
-3. Fork `obsidianmd/obsidian-releases` and add this to the end of `community-plugins.json`:
+3. Fork `obsidianmd/obsidian-releases` and add this to the end of `community-plugins.json`. The `description` must match `manifest.json` exactly, or the bot rejects the entry:
 
    ```json
    {
      "id": "now-playing",
      "name": "Now Playing",
      "author": "Mo van Vuuren",
-     "description": "Stripped-back Windows media controls for Spotify, Audible, Libby, Amazon Music and more.",
+     "description": "Stripped-back Windows media controls: shows what Spotify, Audible, Libby, Amazon Music etc. are playing, with previous, play/pause and next.",
      "repo": "movanvuuren/now-playing"
    }
    ```
